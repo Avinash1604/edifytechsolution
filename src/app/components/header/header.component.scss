@@ -49,6 +49,7 @@
 
     .nav-list {
       display: flex;
+      align-items: center;
       list-style: none;
       gap: 2rem;
       margin: 0;
@@ -86,15 +87,26 @@
       }
     }
 
-    .dropdown {
+    .product-dropdown {
       position: relative;
 
-      .dropdown-toggle {
+      .product-toggle {
         background: none;
         border: none;
         padding: 0;
         font: inherit;
+        font-weight: 500;
+        line-height: inherit;
+        color: #333;
         cursor: pointer;
+        user-select: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+
+        &:hover {
+          color: #ff0055;
+        }
       }
 
       .caret {
@@ -102,7 +114,7 @@
         margin-left: 2px;
       }
 
-      .dropdown-menu {
+      .product-menu {
         display: none;
         position: absolute;
         top: 100%;
@@ -125,13 +137,13 @@
         }
       }
 
-      &.open .dropdown-menu,
-      &:hover .dropdown-menu {
+      &.open .product-menu,
+      &:hover .product-menu {
         display: block;
         margin-top: 10px;
       }
 
-      .dropdown-link {
+      .product-link {
         display: block;
         padding: 0.6rem 1.2rem;
         color: #333;
